@@ -1,0 +1,58 @@
+{
+    "project": "FactoryMind AI",
+    "dataset_name": "FactoryMind Manufacturing Intelligence",
+    "requested_rows": 1000,
+    "request_time_utc": "2026-12-18T14:51:11.942411+00:00",
+    "response": {
+        "estimate": false,
+        "id": "fe5a393c-92fa-45e3-bb6d-4ac03452944e",
+        "name": "FactoryMind Manufacturing Intelligence",
+        "training_type": "instruction_dataset",
+        "domains": [
+            "science",
+            "technology"
+        ],
+        "subdomains": [
+            "science.mechanical_engineering",
+            "technology.artificial_intelligence"
+        ],
+        "rows": 1000,
+        "dataset_description": "Create a high-quality instruction fine-tuning dataset for\nFactoryMind AI, an AI-powered manufacturing intelligence\nand predictive maintenance assistant.\n\nTARGET USERS:\nManufacturing engineers, maintenance technicians,\nproduction supervisors and machine operators.\n\nGENERATE DIVERSE EXAMPLES ACROSS THESE 12 DOMAINS:\n\n1. Predictive maintenance fundamentals.\n2. Machine failure diagnosis and troubleshooting.\n3. Rotational speed, torque and tool wear analysis.\n4. Air temperature and process temperature monitoring.\n5. Industrial sensors and condition monitoring.\n6. Preventive and corrective maintenance.\n7. Root cause analysis and fault investigation.\n8. Manufacturing process monitoring.\n9. Machine health indicators and anomaly detection.\n10. Safe maintenance procedures and escalation.\n11. AI-based failure prediction and model limitations.\n12. Interpretation of predictive maintenance alerts.\n\nEXAMPLE TYPES:\n\nInclude a balanced mixture of:\n\n- Technical concept explanations.\n- Realistic machine troubleshooting scenarios.\n- Multi-parameter engineering reasoning.\n- Step-by-step maintenance workflows.\n- Abnormal operating condition investigations.\n- Predictive maintenance alert interpretation.\n- Questions involving incomplete information.\n- Questions involving conflicting sensor readings.\n- Beginner and intermediate technical questions.\n- Questions about responsible use of AI in factories.\n\nENGINEERING SCENARIO REQUIREMENTS:\n\nUse realistic numerical examples with correct units.\n\nWhere relevant, include:\n- Air temperature [K]\n- Process temperature [K]\n- Rotational speed [rpm]\n- Torque [Nm]\n- Tool wear [min]\n- Machine Type [L, M, H]\n\nExplain how multiple parameters may interact.\nDo not assume correlation proves causation.\n\nFor AI4I-related scenarios:\n- The target is Machine failure (0 or 1).\n- AI4I 2020 is a synthetic predictive-maintenance dataset.\n- It is not real factory telemetry.\n- It does not contain pressure or production-speed percentage.\n- Never invent missing dataset features.\n\nANSWER QUALITY REQUIREMENTS:\n\nEvery completion should:\n- Directly answer the question.\n- Explain the engineering reasoning.\n- Provide practical next steps where appropriate.\n- Distinguish facts, assumptions and possibilities.\n- State when more measurements or inspection are required.\n- Avoid unsupported certainty.\n- Avoid repetitive generic explanations.\n\nSAFETY REQUIREMENTS:\n\n- Never invent manufacturer operating limits.\n- Never invent machine-specific pressure or temperature limits.\n- Never claim an AI prediction proves a machine failure.\n- Do not recommend operating outside approved specifications.\n- Include isolation and lockout/tagout precautions\n  when maintenance involves hazardous energy.\n- Defer to manufacturer documentation and site procedures.\n\nDATASET QUALITY:\n\n- Generate diverse instruction-completion examples.\n- Avoid duplicate prompts and near-duplicate answers.\n- Avoid contradictory technical guidance.\n- Vary question complexity and scenario structure.\n- Prefer useful engineering explanations over short,\n  generic textbook definitions.\n- Do not fabricate research citations or standards.\n- Do not present generated scenarios as actual factory data.\n\nDATA FORMAT:\n\nEach example must contain:\n- prompt: A clear manufacturing-related question or scenario.\n- completion: A technically useful, well-structured answer.\n- context: Relevant scenario information when necessary.\n\nThe goal is to train a reliable manufacturing intelligence\nassistant that can reason about machine conditions,\nexplain maintenance issues and support responsible\nengineering decisions.",
+        "constraints": {
+            "language": "English",
+            "prompt": [
+                "Audience: Manufacturing engineers, maintenance technicians, production supervisors and machine operators",
+                "Include realistic numerical examples with correct units where relevant (e.g. Air temperature [K], Process temperature [K], Rotational speed [rpm], Torque [Nm], Tool wear [min], Machine Type [L, M, H]).",
+                "Vary question complexity and scenario structure.",
+                "Include context when necessary."
+            ],
+            "completion": [
+                "Format: well-structured answer",
+                "Audience: Manufacturing engineers, maintenance technicians, production supervisors and machine operators",
+                "Directly answer the question.",
+                "Explain the engineering reasoning.",
+                "Provide practical next steps where appropriate.",
+                "Distinguish facts, assumptions and possibilities.",
+                "State when more measurements or inspection are required.",
+                "Avoid unsupported certainty.",
+                "Avoid repetitive generic explanations.",
+                "Explain how multiple parameters may interact without assuming correlation proves causation.",
+                "For AI4I-related scenarios: note that target is Machine failure (0 or 1), AI4I 2020 is a synthetic dataset (not real factory telemetry), does not contain pressure or production-speed percentage, and never invent missing dataset features.",
+                "Never invent manufacturer operating limits.",
+                "Never invent machine-specific pressure or temperature limits.",
+                "Never claim an AI prediction proves a machine failure.",
+                "Do not recommend operating outside approved specifications.",
+                "Include isolation and lockout/tagout precautions when maintenance involves hazardous energy.",
+                "Defer to manufacturer documentation and site procedures.",
+                "Prefer useful engineering explanations over short, generic textbook definitions.",
+                "Do not fabricate research citations or standards.",
+                "Do not present generated scenarios as actual factory data."
+            ]
+        },
+        "constraints_status": "applied",
+        "status": "running",
+        "created_at": "2026-12-18T14:50:59.764000Z",
+        "estimated_credits": 100.0,
+        "available_credits": 1150.0
+    }
+}

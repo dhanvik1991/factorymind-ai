@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+*.tmp
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Invalid or diagnostic dataset exports
+data/adaption/manufacturing_knowledge_adapted.jsonl
+data/adaption/manufacturing_knowledge_adapted_check.csv
+data/adaption/manufacturing_knowledge_recovery_candidate.jsonl
+
+# Extracted model files (archive is retained)
+models/autoscientist/extracted/
+data/adaption/diagnostics/
+
+# Local Adaption environment inventory
+reports/available_tools.json
+reports/existing_stacks.json
+reports/hosted_models.json
