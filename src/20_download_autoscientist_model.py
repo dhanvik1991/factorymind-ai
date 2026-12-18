@@ -6,7 +6,7 @@ EXPERIMENT_ID = "82202369-5406-4feb-a054-bd6f5ce5367d"
 OUTPUT_DIR = Path("models/autoscientist")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-OUTPUT_FILE = OUTPUT_DIR / "factorymind_best_model.zip"
+OUTPUT_FILE = OUTPUT_DIR / "factorymind_lora_adapter.tar.zst"
 
 client = Adaption()
 
