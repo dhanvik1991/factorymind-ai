@@ -25,3 +25,9 @@ data/adaption/diagnostics/
 reports/available_tools.json
 reports/existing_stacks.json
 reports/hosted_models.json
+
+# Intermediate curation versions (retain locally)
+data/adaption/manufacturing_knowledge_curated_v[2-7].jsonl
+
+# Extracted model files
+models/autoscientist/extracted_run2/
